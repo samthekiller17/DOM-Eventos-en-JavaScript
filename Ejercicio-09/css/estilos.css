@@ -1,0 +1,51 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    background-color: aliceblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.contenedor, .tarjeta{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 20rem;
+    padding: 2rem;
+    background-color: rgb(164, 210, 241);
+    border-radius: 1rem;
+}
+
+.tarjeta{
+    align-items: center;
+    background-color: white;
+    text-align: center;
+}
+
+input{
+    padding: 0.6rem;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+img{
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
