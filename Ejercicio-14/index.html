@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 14</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!--Calculadora de presupuesto-->
+
+    <div class="contenedor">
+        <h1>Presupuesto</h1>
+
+        <div class="seccion">
+            <input type="number" id="presupuesto" placeholder="Presupuesto inicial">
+            <button id="fijar">Fijar presupuesto</button>
+        </div>
+
+        <div class="seccion">
+            <input type="text" id="gasto" placeholder="Nombre del gasto">
+            <input type="number" id="valor" placeholder="Valor del gasto">
+            <button id="agregar">Agregar gasto</button>
+        </div>
+
+        <p id="aviso"></p>
+
+        <div class="resumen">
+            <p>Presupuesto inicial: $<span id="inicial">0</span></p>
+            <p>Total gastado: $<span id="gastado">0</span></p>
+            <p>Dinero restante: $<span id="restante">0</span></p>
+            <p id="alerta"></p>
+        </div>
+
+        <h2>Gastos</h2>
+        <ul id="lista"></ul>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
